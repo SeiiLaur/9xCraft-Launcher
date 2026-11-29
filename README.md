@@ -18,7 +18,8 @@ The versions list can arrange versions by: "Pre_Classic" -> "4k" -> "Classic" ->
 
 You can find client jars on https://minecraft.wiki.
 
-<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/4f3c55ff-a5e4-462b-b93b-0967dd8eddb3" />
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/8bf42b1f-b2f7-4c90-84ec-7584da26e7ac" />
+
 
 
 ▓░░░░░░░░░░▓░░*Usage*░░▓░░░░░░░░░░░▓
@@ -36,7 +37,7 @@ Another thing, every single version of the 9xCraft Launcher and its successor, 2
 ▓░░░░░░░░░░▓░░*About*░░▓░░░░░░░░░░░▓
 
 I once again own a discord server, which you can join at: https://discord.gg/5YdPQm6hfm;
-Huge thanks to Q0AL for helping me test everything and make a PowerPC build work! (Although I've cut ties with them long ago, therefore the current PPC release may be somewhat hit/miss)
+Huge thanks to Q0AL for helping me test everything and make a PowerPC build work!
 Due to my strong personal convictions, I wish to stress that this launcher in no way endorses a belief in the occult.
 
 ▓▒▓▒▓▒▓▒▓▒▓-Exivaliant; 2026-▓▒▓▒▓▒▓▒▓▒▓
