@@ -11,7 +11,7 @@ This launcher is basically a graphical extension to simple command line strings 
 
 By the way, we now also have an official page at http://9xcraft.org/, go check it out!
 
-The launcher itself is designed to run with Java 5 SE and above. It supports Windows 98 - 11, Linux, MacOS and PowerPC (seperate release). Ontop of that, the Minecraft instances you play fetch their resources entirely locally, which completely bypasses the issue where versions like Classic or Indev would face several problems when not connected to the internet, sometimes not even being able to load worlds without throwing a java.lang.NullPointerException.
+The launcher itself is designed to run with Java 5 SE and above. It supports Windows 98 - 11, Linux, MacOS and PowerPC (separate release). Ontop of that, the Minecraft instances you play fetch their resources entirely locally, which completely bypasses the issue where versions like Classic or Indev would face several problems when not connected to the internet, sometimes not even being able to load worlds without throwing a java.lang.NullPointerException.
 
 To run a game of minecraft, you will need to provide your own .jar files. You can add said jars to the "Versions" folder which is located in the launcher's core directory. Alternatively, you can select "File" --> "Open .jar" in the top menu to point to the path of a Minecraft .jar client on your computer to open it directly without the need to move it into the Versions folder. 
 The versions list can arrange versions by: "Pre_Classic" -> "4k" -> "Classic" -> "Indev" -> "Infdev" -> "Alpha" -> "Beta" -> "Release", if your .jar files start with these strings in their file name, you can use this hierarchy to keep all your versions easily accessible and organized.
@@ -36,7 +36,7 @@ Another thing, every single version of the 9xCraft Launcher and its successor, 2
 
 ▓░░░░░░░░░░▓░░*About*░░▓░░░░░░░░░░░▓
 
-I once again own a discord server, which you can join at: https://discord.gg/5YdPQm6hfm;
+I once again own a discord server, which you can join at: https://discord.gg/eW6ReXSJsS;
 Huge thanks to Q0AL for helping me test everything and make a PowerPC build work!
 Due to my strong personal convictions, I wish to stress that this launcher in no way endorses a belief in the occult.
 
